@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.jjcompany.a100rumo">
+    <!-- Permissões necessárias para acesso ao GPS de alta precisão e carregamento do mapa -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_logo_100rumo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_logo_100rumo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme._100rumo">
+        <activity
+            android:name=".VisualizarTrilhaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ConsultarTrilhasActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RegistrarTrilhaActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ConfiguracaoActivity"
+            android:exported="false" /> <!-- Chave da API do Google Maps (substitua SUA_CHAVE_API_AQUI pela sua chave válida) -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="${MAPS_API_KEY}" /> <!-- Tela 1: Principal (Ponto de entrada do aplicativo) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

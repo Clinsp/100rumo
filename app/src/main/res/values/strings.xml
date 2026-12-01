@@ -1,0 +1,57 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">100rumo</string>
+
+    <!-- Tela principal -->
+    <string name="subtitulo_app">Rastreamento GPS e Gerenciamento de Trilhas</string>
+    <string name="logo_app_descricao">Logo do aplicativo 100rumo</string>
+    <string name="btn_registrar_trilha">Registrar Trilha</string>
+    <string name="btn_consultar_trilhas">Consultar Trilhas</string>
+    <string name="btn_configuracoes">Configurações</string>
+
+    <!-- Tela de configuração -->
+    <string name="config_titulo">Configurações do Mapa</string>
+    <string name="config_descricao">As preferências definidas aqui serão aplicadas em todas as telas com mapa.</string>
+    <string name="config_tipo_mapa">1. Tipo de Mapa</string>
+    <string name="config_vetorial">Vetorial (Padrão)</string>
+    <string name="config_satelite">Satélite</string>
+    <string name="config_navegacao">2. Forma de Navegação</string>
+    <string name="config_north_up">North Up (Padrão)</string>
+    <string name="config_north_up_descricao">O mapa permanece sempre orientado na direção Norte.</string>
+    <string name="config_course_up">Course Up</string>
+    <string name="config_course_up_descricao">O mapa gira conforme a direção do deslocamento (rumo).</string>
+    <string name="btn_salvar_configuracoes">Salvar Configurações</string>
+    <string name="btn_voltar">Voltar</string>
+
+    <!-- Tela de registro de trilha -->
+    <string name="rotulo_velocidade_atual">Velocidade Atual</string>
+    <string name="rotulo_velocidade_maxima">Velocidade Máxima</string>
+    <string name="valor_velocidade_zero">0.0 km/h</string>
+    <string name="rotulo_tempo_decorrido">Tempo Decorrido</string>
+    <string name="rotulo_distancia_total">Distância Total</string>
+    <string name="valor_distancia_zero">0.00 km</string>
+    <string name="btn_iniciar">Iniciar</string>
+    <string name="btn_finalizar">Finalizar</string>
+
+    <!-- Tela de consulta de trilhas -->
+    <string name="consultar_titulo">Trilhas Registradas</string>
+    <string name="consultar_descricao">Toque em uma trilha para visualizar, editar ou apagar</string>
+    <string name="btn_apagar_intervalo">Apagar por Intervalo</string>
+    <string name="btn_apagar_todas">Apagar Todas</string>
+    <!-- "momento" esta correto em portugues; o aviso do lint e um falso positivo -->
+    <string name="lista_vazia" tools:ignore="Typos">Nenhuma trilha registrada até o momento.</string>
+    <string name="btn_voltar_menu">Voltar ao Menu</string>
+
+    <!-- Tela de visualização de trilha -->
+    <string name="nome_trilha">Nome da Trilha</string>
+    <!-- Os hifens fazem parte do placeholder da data -->
+    <string name="vis_data_inicio" tools:ignore="TypographyDashes">Início: --/--/---- --:--:--</string>
+    <string name="vis_data_inicio_formatado">Início: %1$s</string>
+    <string name="vis_velocidades">Vel. Média: 0.0 km/h  |  Vel. Máxima: 0.0 km/h</string>
+    <string name="vis_distancia_duracao">Distância: 0.00 km  |  Duração: 00:00:00</string>
+    <string name="btn_voltar_lista">Voltar para Lista</string>
+
+    <!-- Item da lista de trilhas -->
+    <string name="item_data_inicio">Início: 30/11/2026 14:00:00</string>
+    <string name="item_data_inicio_formatado">Início: %1$s</string>
+    <string name="item_resumo">Distância: 2.50 km | Vel. Máx: 18.4 km/h</string>
+</resources>

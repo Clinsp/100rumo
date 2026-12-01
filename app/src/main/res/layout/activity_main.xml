@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:ignore="Overdraw"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F8"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Logo oficial do aplicativo 100rumo -->
+    <ImageView
+        android:id="@+id/ivLogoApp"
+        android:layout_width="110dp"
+        android:layout_height="110dp"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="@string/logo_app_descricao"
+        android:src="@drawable/ic_logo_100rumo" />
+
+    <!-- Nome do aplicativo -->
+    <TextView
+        android:id="@+id/tvTituloApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textColor="#1B5E20"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <!-- Subtítulo descritivo -->
+    <TextView
+        android:id="@+id/tvSubtituloApp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="36dp"
+        android:gravity="center"
+        android:text="@string/subtitulo_app"
+        android:textColor="#546E7A"
+        android:textSize="15sp" />
+
+    <!-- Botão 1: Registrar Trilha -->
+    <Button
+        android:id="@+id/btnRegistrarTrilha"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#2E7D32"
+        android:text="@string/btn_registrar_trilha"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <!-- Botão 2: Consultar Trilhas -->
+    <Button
+        android:id="@+id/btnConsultarTrilhas"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#1565C0"
+        android:text="@string/btn_consultar_trilhas"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <!-- Botão 3: Configurações -->
+    <Button
+        android:id="@+id/btnConfiguracoes"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:backgroundTint="#455A64"
+        android:text="@string/btn_configuracoes"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

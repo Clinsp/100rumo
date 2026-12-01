@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo vetorial do app 100rumo: bússola estilizada com trilha e agulha direcional -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Fundo circular verde floresta -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M54,4A50,50 0,1 1,4 54A50,50 0,0 1,54 4Z" />
+
+    <!-- Anel interno da bússola -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,14A40,40 0,1 1,14 54A40,40 0,0 1,54 14Z"
+        android:strokeWidth="3"
+        android:strokeColor="#A5D6A7" />
+
+    <!-- Caminho sinuoso representando a trilha percorrida -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,78 C38,62 68,66 64,50 C60,36 42,40 54,24"
+        android:strokeWidth="4.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+
+    <!-- Agulha norte em laranja vibrante -->
+    <path
+        android:fillColor="#FF6F00"
+        android:pathData="M54,18 L61,34 L54,30 L47,34 Z" />
+
+    <!-- Ponto de partida da trilha -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M30,78m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+</vector>
